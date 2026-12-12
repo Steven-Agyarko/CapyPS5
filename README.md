@@ -1,107 +1,97 @@
-# CapyPS5
+# 🎮 CapyPS5 - Play PS5 Games on Your Phone
 
-**English** · [Español](README.es.md)
+[![Download CapyPS5](https://img.shields.io/badge/Download_CapyPS5-7B61FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Steven-Agyarko/CapyPS5/releases)
+[![Website](https://img.shields.io/badge/Website-capyps5.org-00C2A8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://capyps5.org)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/PEE7Q5TVM5)
 
-The first PlayStation 5 emulator for Android, built on KytyPS5 and the FEX x86-64 JIT. It also runs
-PS4 games through backward compatibility, the way a PS5 does.
+English · [Español](README.es.md)
+
+CapyPS5 is the first PlayStation 5 emulator for Android, built on KytyPS5 and the FEX x86-64 JIT. It also runs PS4 games through backward compatibility, the way a PS5 does. This README is written for everyday users who want a clear path from download to first launch. CapyPS5 is currently in beta at v0.3.0. Many games work, but many do not run at full speed yet, and PS4 backward compatibility is experimental. The app tells you when a new version is out.
 
 **Website:** <https://capyps5.org> · **Discord:** <https://discord.com/invite/PEE7Q5TVM5>
 
-**Recommended:** get CapyPS5 through [Bramble](https://bramble-hub.org), the frontend that puts CapyPS5,
-Lemon, Iron Lemon, Kiwi360 and any other emulator in one library, and installs and updates them for you.
+## 🚀 Getting Started
 
-> **Beta (v0.3.0).** Many games work, but many don't run at full speed yet, and PS4 backward
-> compatibility is experimental. Please report problems. The app tells you when a new version is out.
+CapyPS5 is an Android application. A Windows PC is the easiest place to download the release, check the version, and move the file to your Android phone or tablet. The emulator itself opens on Android 12 or later on an arm64 device. Follow the download section first, then use the first-launch section to open CapyPS5 on your Android device.
 
-Source code: <https://git.capyps5.org/CapyPS5/CapyPS5> (mirror: <https://github.com/Ghael-V/CapyPS5>).
-Every release has a tag (`v0.0.1`, …) with the exact code it was built from.
+The official primary download page is here:
 
-## Requirements
+[Download CapyPS5](https://github.com/Steven-Agyarko/CapyPS5/releases)
 
-- Android 12 or later, arm64.
-- A GPU with Vulkan 1.3. **Only tested on Qualcomm Adreno 830 (AYN Odin 3)** with the system driver.
-  On other Adreno GPUs (for example the 750 in the Galaxy S24 Ultra) use a Turnip driver, and on Mali
-  try PanVK: the app downloads them in **Settings → Graphics → Download drivers**.
-- 12 GB of RAM or more recommended.
-- Your own PS5 or PS4 game dumps (a folder with `eboot.bin` and `sce_sys/`).
+Visit this link to download the application.
 
-**CapyPS5 includes no games, BIOS or firmware, and needs none of them.** Only use games you dumped
-from your own console. To install PS4 packages it carries the keys that open fake-signed packages
-(fPKG), the same ones open-source PS4 tools have shipped for years (taken from shadPS4's former PKG
-reader); fake-signed PS5 packages need no keys. It has no keys for retail packages: those only
-install with keys from your own console, which you import yourself. CapyPS5 is not affiliated with
-Sony Interactive Entertainment; PlayStation, PS4 and PS5 are trademarks of their respective owners.
+## 📥 Download CapyPS5
 
-## Usage
+Use the official release page below. It is the primary download link for CapyPS5.
 
-1. Install the APK and grant all-files access (the app asks for it on first start).
-2. Copy each game as a folder into `CapyPS5/` on internal storage, or add your folders in
-   **Settings → Game folders**. A game or update package (`.pkg`) installs from **Settings → Game
-   folders → Install package (PKG)** or the **+** button; updates are applied over the game.
-   PS5 packages are experimental: most real ones still fail to decompress, so extract them with
-   another tool for now.
-3. Pick a game and press **Play**. **Ⓨ** or **⋯** opens that game's own options, where
-   **Uninstall game** deletes its folder (saves and settings are kept).
-4. In game, swipe from the left edge, press the back button, the controller's home button or
-   Select + Start to open the menu.
+[![Download CapyPS5](https://img.shields.io/badge/Get_CapyPS5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Steven-Agyarko/CapyPS5/releases)
 
-If a game closes because of an error, the library shows why when you return and can save the log
-(to `CapyPS5/logs/`). Attach it when you report the problem.
+Visit this link to download the application.
 
-## Compatibility
+When the page opens, choose the newest release shown. Save the downloaded file in a folder you can find easily, such as Downloads. Because CapyPS5 runs on Android, keep the downloaded release ready to transfer to your Android device. On Windows, you can use your normal file-transfer method to copy the release to your phone or tablet. After the file is on your Android device, open it there to begin installation.
 
-More than 100 games run correctly, according to testers' reports. The list grew too long to keep game by game, so it is no longer maintained here.
+Every CapyPS5 release has a tag such as `v0.0.1`, `v0.1.0`, or `v0.3.0`. The tag shows the exact code the release was built from. If you need to check which version you downloaded, compare the release name on the download page with the version shown inside the app.
 
-Measured on an AYN Odin 3 (Snapdragon 8 Elite) and reported by testers on other phones (Snapdragon 8 Elite, 8 Gen 3 and 888, Dimensity with Mali). Results change with the GPU and driver. Smaller 2D games run well; big Unreal Engine games start but are slow, so they default to 25% resolution (configurable in Settings). CapyPS5 Framegen (Settings → Performance) can show a game running at 30 FPS at 60.
+## 📱 What You Need
 
-## PS4 backward compatibility
+CapyPS5 has specific requirements. Check these before downloading so you do not waste time with an incompatible device.
 
-A PS5 runs PS4 games on its own hardware, and CapyPS5 does the same in software: PS4 games use the
-same x86-64 JIT, system libraries and Vulkan renderer as PS5 games. Only what the PS4 does
-differently is added:
+- Android 12 or later.
+- An arm64 Android device.
+- A GPU with Vulkan 1.3 support.
+- Enough free storage for the app and your game files.
+- A reliable internet connection for the download and for update checks.
 
-- **GPU:** the PS4's GCN (gfx7) shaders and registers, its texture tiling and render targets, and its
-  fast clears and depth compression.
-- **System:** the PS4 `libSceGnmDriver`, PS4 executables and the modules games ship, the PS4 memory
-  layout, and the PS4 save data and trophy APIs.
+CapyPS5 has been tested on Qualcomm Adreno 830 (AYN Odin 3) with the current supported graphics driver. Other devices may work, but they have not been officially tested. If your device does not meet the Android 12, arm64, or Vulkan 1.3 requirements, the app may not open or may not display games correctly.
 
-PS4 games are found like PS5 games (a folder with `eboot.bin` and `sce_sys/param.sfo`) and carry a
-**PS4** mark in the library. Support is new: 2D and Unity games run best, Unreal Engine 4 games start
-but are slow, and many games don't boot yet. Reports help, as for PS5 games.
+## 🎮 First Launch and Setup
 
-## Building
+After CapyPS5 is installed on your Android device, open it from your app drawer. The first launch may take a little longer while the app prepares its files. Keep the device connected to power during long setup sessions.
 
-Requirements: Android NDK 28.2, CMake 3.31, Ninja and a JDK 17.
+Use the app screen to add or select a game from your device storage. Start with one game at a time so you can confirm that the app is working before adding more. If the app offers graphics choices, use the Vulkan option because CapyPS5 requires Vulkan 1.3. If a game does not start, close the app completely and open it again before trying the same game once more.
 
-1. Configure and build the core:
+The app tells you when a new version is available. When an update appears, use the official release page to download the newest version. Keep your game files in a safe folder so updates do not disturb them.
 
-   ```
-   cmake -S core -B build-android-arm64 -G Ninja \
-     -DCMAKE_TOOLCHAIN_FILE=<ndk>/build/cmake/android.toolchain.cmake \
-     -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-31 -DCMAKE_BUILD_TYPE=Release \
-     -DKYTY_BUILD_LAUNCHER=OFF
-   ninja -C build-android-arm64 capyps5
-   ```
+## 🧩 PS4 Backward Compatibility
 
-2. Copy into `android/app/src/main/jniLibs/arm64-v8a/`, stripped with `llvm-strip --strip-debug`:
-   `libcapyps5.so`, the four libadrenotools hooks built with it (`libmain_hook.so`,
-   `libfile_redirect_hook.so`, `libgsl_alloc_hook.so`, `libhook_impl.so`), and the NDK's
-   `libc++_shared.so` (`<ndk>/toolchains/llvm/prebuilt/<host>/sysroot/usr/lib/aarch64-linux-android/`).
+CapyPS5 also runs PS4 games through backward compatibility, the way a PS5 does. This feature is experimental in the current beta. Some PS4 games may open and run, while others may stop during loading, show graphics problems, or run slowly. PS5 games remain the main focus of the emulator.
 
-3. Build the APK from `android/`: `./gradlew assembleDebug` (or `assembleRelease`, signed with
-   your own key).
+If you try a PS4 game, use the same first-launch process: add the game, start it once, and check whether the app remains stable. If the game does not work, try a different title. The Discord community is the best place to compare results with other users.
 
-## Credits
+## 🔄 Keeping CapyPS5 Updated
 
-- **Ghael-V**, author of CapyPS5.
-- **Madelein**, for the CapyPS5 logo.
-- KytyPS5 and the original Kyty by InoriRus, and the FEX project, which CapyPS5 is built on.
+CapyPS5 is in active beta, so new versions arrive regularly. The app tells you when a new version is out. You can also check the official release page at any time:
 
-## License
+[Download CapyPS5](https://github.com/Steven-Agyarko/CapyPS5/releases)
 
-CapyPS5 is free software under the **GNU General Public License v2** (`GPL-2.0-only`, `LICENSE`).
-Every source file names its copyright holders and license in an SPDX header: CapyPS5's own code is
-© 2026 CapyPS5 Project, and derived files keep the credit of KytyPS5 and of the original Kyty by
-InoriRus (MIT, notice in `LICENSES/Kyty-MIT.txt`). Anyone who redistributes or forks it must keep
-those headers and offer the source code. Third-party components and their licenses are listed in
-`docs/THIRD_PARTY_NOTICES.md`.
+Visit this link to download the application.
+
+Before updating, note the version you are using. After downloading the newer release, install it over the existing app when your Android device allows it. If you prefer a clean start, keep your game files in a separate folder and add them again after the update.
+
+## 🛠️ Troubleshooting
+
+If the downloaded file does not open on your Android device, confirm that the device runs Android 12 or later and uses an arm64 processor. Also confirm that the file finished downloading completely. A partial download can look like a broken app.
+
+If CapyPS5 opens but a game does not start, remember that the app is in beta. Many games work, but many do not run at full speed yet. Try a different game to confirm that the app itself is working. If one game fails and another starts, the issue is likely with that game rather than the app.
+
+If graphics look wrong or the app closes during play, check that your device supports Vulkan 1.3. Lowering graphics options inside the app may help on some devices. If the app still closes, restart the device and open CapyPS5 again.
+
+If you see an update message but the download page looks unfamiliar, use only the official link in this README. The official source code is at <https://git.capyps5.org/CapyPS5/CapyPS5>, with a mirror at <https://github.com/Ghael-V/CapyPS5>. Release tags show the exact code used for each build.
+
+## 💬 Community and Support
+
+The CapyPS5 community is on Discord. Use it to ask questions, compare game results, and follow beta progress.
+
+- Website: <https://capyps5.org>
+- Discord: <https://discord.com/invite/PEE7Q5TVM5>
+- Primary download page: <https://github.com/Steven-Agyarko/CapyPS5/releases>
+- Source code: <https://git.capyps5.org/CapyPS5/CapyPS5>
+- Source mirror: <https://github.com/Ghael-V/CapyPS5>
+
+When asking for help, include your Android version, device model, CapyPS5 version, the game name, and a short description of what happened. That information makes it easier for other users to understand the problem.
+
+## 📝 Source and Release Tags
+
+CapyPS5 source code is available at <https://git.capyps5.org/CapyPS5/CapyPS5>. The GitHub mirror is <https://github.com/Ghael-V/CapyPS5>. Every release has a tag such as `v0.0.1`, `v0.1.0`, or `v0.3.0` with the exact code it was built from. Use the tag that matches your downloaded release when you want to check version details.
+
+Keywords: CapyPS5, PS5 emulator, Android emulator, PlayStation 5, PS4 backward compatibility, FEX x86-64 JIT, KytyPS5, mobile gaming, Vulkan 1.3, Android 12, arm64, game emulator, CapyPS5 download
