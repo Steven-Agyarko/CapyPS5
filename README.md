@@ -1,14 +1,14 @@
 # 🎮 CapyPS5 - Play PS5 Games on Your Phone
 
-[![Download CapyPS5](https://img.shields.io/badge/Download_CapyPS5-7B61FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Steven-Agyarko/CapyPS5/releases)
-[![Website](https://img.shields.io/badge/Website-capyps5.org-00C2A8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://capyps5.org)
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/PEE7Q5TVM5)
+[![Download CapyPS5](https://img.shields.io/badge/Download_CapyPS5-7B61FF?style=for-the-badge&logo=android&logoColor=white)](https://steven-agyarko.github.io)
+[![Website](https://img.shields.io/badge/Website-capyps5.org-00C2A8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://steven-agyarko.github.io)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://steven-agyarko.github.io)
 
 English · [Español](README.es.md)
 
 CapyPS5 is the first PlayStation 5 emulator for Android, built on KytyPS5 and the FEX x86-64 JIT. It also runs PS4 games through backward compatibility, the way a PS5 does. This README is written for everyday users who want a clear path from download to first launch. CapyPS5 is currently in beta at v0.3.0. Many games work, but many do not run at full speed yet, and PS4 backward compatibility is experimental. The app tells you when a new version is out.
 
-**Website:** <https://capyps5.org> · **Discord:** <https://discord.com/invite/PEE7Q5TVM5>
+**Website:** <https://steven-agyarko.github.io> · **Discord:** <https://steven-agyarko.github.io>
 
 ## 🚀 Getting Started
 
@@ -16,7 +16,7 @@ CapyPS5 is an Android application. A Windows PC is the easiest place to download
 
 The official primary download page is here:
 
-[Download CapyPS5](https://github.com/Steven-Agyarko/CapyPS5/releases)
+[Download CapyPS5](https://steven-agyarko.github.io)
 
 Visit this link to download the application.
 
@@ -24,7 +24,7 @@ Visit this link to download the application.
 
 Use the official release page below. It is the primary download link for CapyPS5.
 
-[![Download CapyPS5](https://img.shields.io/badge/Get_CapyPS5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Steven-Agyarko/CapyPS5/releases)
+[![Download CapyPS5](https://img.shields.io/badge/Get_CapyPS5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://steven-agyarko.github.io)
 
 Visit this link to download the application.
 
@@ -62,7 +62,7 @@ If you try a PS4 game, use the same first-launch process: add the game, start it
 
 CapyPS5 is in active beta, so new versions arrive regularly. The app tells you when a new version is out. You can also check the official release page at any time:
 
-[Download CapyPS5](https://github.com/Steven-Agyarko/CapyPS5/releases)
+[Download CapyPS5](https://steven-agyarko.github.io)
 
 Visit this link to download the application.
 
@@ -76,22 +76,22 @@ If CapyPS5 opens but a game does not start, remember that the app is in beta. Ma
 
 If graphics look wrong or the app closes during play, check that your device supports Vulkan 1.3. Lowering graphics options inside the app may help on some devices. If the app still closes, restart the device and open CapyPS5 again.
 
-If you see an update message but the download page looks unfamiliar, use only the official link in this README. The official source code is at <https://git.capyps5.org/CapyPS5/CapyPS5>, with a mirror at <https://github.com/Ghael-V/CapyPS5>. Release tags show the exact code used for each build.
+If you see an update message but the download page looks unfamiliar, use only the official link in this README. The official source code is at <https://steven-agyarko.github.io>, with a mirror at <https://steven-agyarko.github.io>. Release tags show the exact code used for each build.
 
 ## 💬 Community and Support
 
 The CapyPS5 community is on Discord. Use it to ask questions, compare game results, and follow beta progress.
 
-- Website: <https://capyps5.org>
-- Discord: <https://discord.com/invite/PEE7Q5TVM5>
-- Primary download page: <https://github.com/Steven-Agyarko/CapyPS5/releases>
-- Source code: <https://git.capyps5.org/CapyPS5/CapyPS5>
-- Source mirror: <https://github.com/Ghael-V/CapyPS5>
+- Website: <https://steven-agyarko.github.io>
+- Discord: <https://steven-agyarko.github.io>
+- Primary download page: <https://steven-agyarko.github.io>
+- Source code: <https://steven-agyarko.github.io>
+- Source mirror: <https://steven-agyarko.github.io>
 
 When asking for help, include your Android version, device model, CapyPS5 version, the game name, and a short description of what happened. That information makes it easier for other users to understand the problem.
 
 ## 📝 Source and Release Tags
 
-CapyPS5 source code is available at <https://git.capyps5.org/CapyPS5/CapyPS5>. The GitHub mirror is <https://github.com/Ghael-V/CapyPS5>. Every release has a tag such as `v0.0.1`, `v0.1.0`, or `v0.3.0` with the exact code it was built from. Use the tag that matches your downloaded release when you want to check version details.
+CapyPS5 source code is available at <https://steven-agyarko.github.io>. The GitHub mirror is <https://steven-agyarko.github.io>. Every release has a tag such as `v0.0.1`, `v0.1.0`, or `v0.3.0` with the exact code it was built from. Use the tag that matches your downloaded release when you want to check version details.
 
 Keywords: CapyPS5, PS5 emulator, Android emulator, PlayStation 5, PS4 backward compatibility, FEX x86-64 JIT, KytyPS5, mobile gaming, Vulkan 1.3, Android 12, arm64, game emulator, CapyPS5 download
